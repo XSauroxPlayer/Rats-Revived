@@ -2,6 +2,8 @@
 
 *[Italiano](README.it.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 **Rats!** 3.0 (Sean O'Connor, Windows Games UK, 1994-2004) on Windows 10 and 11: no installer, crisp scaling at
 modern resolutions, the whole maze on screen, full screen, and the original help back.
 
@@ -75,3 +77,7 @@ powershell -File tools\run_test.ps1 -Seconds 12 -Shots "5 9" -Actions "2:dlg 1;3
 
 The code in this repository is under the MIT license (see `LICENSE`).
 Rats! and its data belong to their rights holders.
+
+## Support
+
+This project is free. If it is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/xsauroxplayer).

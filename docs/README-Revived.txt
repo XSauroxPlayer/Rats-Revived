@@ -1,5 +1,6 @@
 RATS! - REVIVED
 https://github.com/XSauroxPlayer/Rats-Revived
+Support / Supporto: https://ko-fi.com/xsauroxplayer
 
 Rats! 3.0 (Sean O'Connor, Windows Games UK, 1994-2004) for Windows 10 and 11.
 No installation: run Rats.exe.
